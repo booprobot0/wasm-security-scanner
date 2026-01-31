@@ -1,0 +1,10 @@
+/Users/bencaunt/.openclaw/workspace/wasm-security-scanner/target/release/deps/wasmtime_fiber-85ef84f883fc2718.d: /Users/bencaunt/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wasmtime-fiber-28.0.1/src/lib.rs /Users/bencaunt/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wasmtime-fiber-28.0.1/src/stackswitch.rs /Users/bencaunt/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wasmtime-fiber-28.0.1/src/unix.rs /Users/bencaunt/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wasmtime-fiber-28.0.1/src/stackswitch/aarch64.rs
+
+/Users/bencaunt/.openclaw/workspace/wasm-security-scanner/target/release/deps/libwasmtime_fiber-85ef84f883fc2718.rlib: /Users/bencaunt/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wasmtime-fiber-28.0.1/src/lib.rs /Users/bencaunt/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wasmtime-fiber-28.0.1/src/stackswitch.rs /Users/bencaunt/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wasmtime-fiber-28.0.1/src/unix.rs /Users/bencaunt/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wasmtime-fiber-28.0.1/src/stackswitch/aarch64.rs
+
+/Users/bencaunt/.openclaw/workspace/wasm-security-scanner/target/release/deps/libwasmtime_fiber-85ef84f883fc2718.rmeta: /Users/bencaunt/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wasmtime-fiber-28.0.1/src/lib.rs /Users/bencaunt/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wasmtime-fiber-28.0.1/src/stackswitch.rs /Users/bencaunt/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wasmtime-fiber-28.0.1/src/unix.rs /Users/bencaunt/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wasmtime-fiber-28.0.1/src/stackswitch/aarch64.rs
+
+/Users/bencaunt/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wasmtime-fiber-28.0.1/src/lib.rs:
+/Users/bencaunt/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wasmtime-fiber-28.0.1/src/stackswitch.rs:
+/Users/bencaunt/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wasmtime-fiber-28.0.1/src/unix.rs:
+/Users/bencaunt/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wasmtime-fiber-28.0.1/src/stackswitch/aarch64.rs:

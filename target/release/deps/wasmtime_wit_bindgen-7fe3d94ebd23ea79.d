@@ -1,0 +1,10 @@
+/Users/bencaunt/.openclaw/workspace/wasm-security-scanner/target/release/deps/wasmtime_wit_bindgen-7fe3d94ebd23ea79.d: /Users/bencaunt/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wasmtime-wit-bindgen-28.0.1/src/lib.rs /Users/bencaunt/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wasmtime-wit-bindgen-28.0.1/src/rust.rs /Users/bencaunt/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wasmtime-wit-bindgen-28.0.1/src/source.rs /Users/bencaunt/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wasmtime-wit-bindgen-28.0.1/src/types.rs
+
+/Users/bencaunt/.openclaw/workspace/wasm-security-scanner/target/release/deps/libwasmtime_wit_bindgen-7fe3d94ebd23ea79.rlib: /Users/bencaunt/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wasmtime-wit-bindgen-28.0.1/src/lib.rs /Users/bencaunt/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wasmtime-wit-bindgen-28.0.1/src/rust.rs /Users/bencaunt/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wasmtime-wit-bindgen-28.0.1/src/source.rs /Users/bencaunt/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wasmtime-wit-bindgen-28.0.1/src/types.rs
+
+/Users/bencaunt/.openclaw/workspace/wasm-security-scanner/target/release/deps/libwasmtime_wit_bindgen-7fe3d94ebd23ea79.rmeta: /Users/bencaunt/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wasmtime-wit-bindgen-28.0.1/src/lib.rs /Users/bencaunt/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wasmtime-wit-bindgen-28.0.1/src/rust.rs /Users/bencaunt/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wasmtime-wit-bindgen-28.0.1/src/source.rs /Users/bencaunt/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wasmtime-wit-bindgen-28.0.1/src/types.rs
+
+/Users/bencaunt/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wasmtime-wit-bindgen-28.0.1/src/lib.rs:
+/Users/bencaunt/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wasmtime-wit-bindgen-28.0.1/src/rust.rs:
+/Users/bencaunt/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wasmtime-wit-bindgen-28.0.1/src/source.rs:
+/Users/bencaunt/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wasmtime-wit-bindgen-28.0.1/src/types.rs:

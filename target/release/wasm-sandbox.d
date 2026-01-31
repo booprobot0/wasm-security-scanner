@@ -1,0 +1,1 @@
+/Users/bencaunt/.openclaw/workspace/wasm-security-scanner/target/release/wasm-sandbox: /Users/bencaunt/.openclaw/workspace/wasm-security-scanner/host/src/main.rs /Users/bencaunt/.openclaw/workspace/wasm-security-scanner/wit/skill.wit

@@ -1,0 +1,2 @@
+cargo:rerun-if-changed=build.rs
+cargo:rustc-env=DEBUG_OUTPUT_DIR=/Users/bencaunt/.openclaw/workspace/wasm-security-scanner/target/release/build/wasmtime-component-macro-9bbb8a06c7582104/out

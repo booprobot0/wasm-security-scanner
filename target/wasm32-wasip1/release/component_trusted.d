@@ -1,0 +1,1 @@
+/Users/bencaunt/.openclaw/workspace/wasm-sandbox-mvp/target/wasm32-wasip1/release/component_trusted.wasm: /Users/bencaunt/.openclaw/workspace/wasm-sandbox-mvp/component-trusted/src/lib.rs /Users/bencaunt/.openclaw/workspace/wasm-sandbox-mvp/wit/skill.wit

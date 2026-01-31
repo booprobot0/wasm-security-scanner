@@ -1,0 +1,14 @@
+/Users/bencaunt/.openclaw/workspace/wasm-security-scanner/target/release/deps/serde-384d8c5228580b04.d: /Users/bencaunt/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs /Users/bencaunt/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs /Users/bencaunt/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs /Users/bencaunt/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs /Users/bencaunt/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs /Users/bencaunt/.openclaw/workspace/wasm-security-scanner/target/release/build/serde-1c63c7fd4dc7d7d0/out/private.rs
+
+/Users/bencaunt/.openclaw/workspace/wasm-security-scanner/target/release/deps/libserde-384d8c5228580b04.rlib: /Users/bencaunt/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs /Users/bencaunt/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs /Users/bencaunt/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs /Users/bencaunt/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs /Users/bencaunt/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs /Users/bencaunt/.openclaw/workspace/wasm-security-scanner/target/release/build/serde-1c63c7fd4dc7d7d0/out/private.rs
+
+/Users/bencaunt/.openclaw/workspace/wasm-security-scanner/target/release/deps/libserde-384d8c5228580b04.rmeta: /Users/bencaunt/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs /Users/bencaunt/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs /Users/bencaunt/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs /Users/bencaunt/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs /Users/bencaunt/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs /Users/bencaunt/.openclaw/workspace/wasm-security-scanner/target/release/build/serde-1c63c7fd4dc7d7d0/out/private.rs
+
+/Users/bencaunt/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs:
+/Users/bencaunt/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs:
+/Users/bencaunt/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs:
+/Users/bencaunt/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs:
+/Users/bencaunt/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs:
+/Users/bencaunt/.openclaw/workspace/wasm-security-scanner/target/release/build/serde-1c63c7fd4dc7d7d0/out/private.rs:
+
+# env-dep:OUT_DIR=/Users/bencaunt/.openclaw/workspace/wasm-security-scanner/target/release/build/serde-1c63c7fd4dc7d7d0/out

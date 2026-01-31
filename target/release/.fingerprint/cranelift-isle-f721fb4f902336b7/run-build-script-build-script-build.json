@@ -1,0 +1,1 @@
+{"rustc":9653796006592592643,"features":"","declared_features":"","target":0,"profile":0,"path":0,"deps":[[17880686491158424071,"build_script_build",false,10856125486302816508]],"local":[{"RerunIfChanged":{"output":"release/build/cranelift-isle-f721fb4f902336b7/output","paths":["build.rs","isle_examples"]}}],"rustflags":[],"config":0,"compile_kind":0}

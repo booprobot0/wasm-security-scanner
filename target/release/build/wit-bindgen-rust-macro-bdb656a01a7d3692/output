@@ -1,0 +1,2 @@
+cargo:rerun-if-changed=build.rs
+cargo:rustc-env=DEBUG_OUTPUT_DIR=/Users/bencaunt/.openclaw/workspace/wasm-sandbox-mvp/target/release/build/wit-bindgen-rust-macro-bdb656a01a7d3692/out

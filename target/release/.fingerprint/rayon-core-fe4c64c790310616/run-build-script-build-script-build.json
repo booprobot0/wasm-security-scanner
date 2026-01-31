@@ -1,0 +1,1 @@
+{"rustc":9653796006592592643,"features":"","declared_features":"","target":0,"profile":0,"path":0,"deps":[[3746573929696391749,"build_script_build",false,4726336866837716969]],"local":[{"RerunIfChanged":{"output":"release/build/rayon-core-fe4c64c790310616/output","paths":["build.rs"]}}],"rustflags":[],"config":0,"compile_kind":0}

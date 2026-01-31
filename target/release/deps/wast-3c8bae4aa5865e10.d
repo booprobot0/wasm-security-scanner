@@ -1,0 +1,11 @@
+/Users/bencaunt/.openclaw/workspace/wasm-sandbox-mvp/target/release/deps/wast-3c8bae4aa5865e10.d: /Users/bencaunt/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wast-35.0.2/src/lib.rs /Users/bencaunt/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wast-35.0.2/src/ast/mod.rs /Users/bencaunt/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wast-35.0.2/src/lexer.rs /Users/bencaunt/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wast-35.0.2/src/parser.rs /Users/bencaunt/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wast-35.0.2/src/ast/token.rs
+
+/Users/bencaunt/.openclaw/workspace/wasm-sandbox-mvp/target/release/deps/libwast-3c8bae4aa5865e10.rlib: /Users/bencaunt/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wast-35.0.2/src/lib.rs /Users/bencaunt/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wast-35.0.2/src/ast/mod.rs /Users/bencaunt/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wast-35.0.2/src/lexer.rs /Users/bencaunt/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wast-35.0.2/src/parser.rs /Users/bencaunt/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wast-35.0.2/src/ast/token.rs
+
+/Users/bencaunt/.openclaw/workspace/wasm-sandbox-mvp/target/release/deps/libwast-3c8bae4aa5865e10.rmeta: /Users/bencaunt/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wast-35.0.2/src/lib.rs /Users/bencaunt/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wast-35.0.2/src/ast/mod.rs /Users/bencaunt/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wast-35.0.2/src/lexer.rs /Users/bencaunt/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wast-35.0.2/src/parser.rs /Users/bencaunt/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wast-35.0.2/src/ast/token.rs
+
+/Users/bencaunt/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wast-35.0.2/src/lib.rs:
+/Users/bencaunt/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wast-35.0.2/src/ast/mod.rs:
+/Users/bencaunt/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wast-35.0.2/src/lexer.rs:
+/Users/bencaunt/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wast-35.0.2/src/parser.rs:
+/Users/bencaunt/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wast-35.0.2/src/ast/token.rs:

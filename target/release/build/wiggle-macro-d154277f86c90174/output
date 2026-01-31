@@ -1,0 +1,2 @@
+cargo:rerun-if-changed=build.rs
+cargo:rustc-env=DEBUG_OUTPUT_DIR=/Users/bencaunt/.openclaw/workspace/wasm-security-scanner/target/release/build/wiggle-macro-d154277f86c90174/out

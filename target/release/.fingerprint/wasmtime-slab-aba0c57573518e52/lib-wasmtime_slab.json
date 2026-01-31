@@ -1,0 +1,1 @@
+{"rustc":9653796006592592643,"features":"[]","declared_features":"[]","target":15117923418851484450,"profile":15126039720000482715,"path":14284389082876266924,"deps":[],"local":[{"CheckDepInfo":{"dep_info":"release/.fingerprint/wasmtime-slab-aba0c57573518e52/dep-lib-wasmtime_slab","checksum":false}}],"rustflags":[],"config":8247474407144887393,"compile_kind":0}

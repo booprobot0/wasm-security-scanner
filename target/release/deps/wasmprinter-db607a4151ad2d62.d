@@ -1,0 +1,10 @@
+/Users/bencaunt/.openclaw/workspace/wasm-security-scanner/target/release/deps/wasmprinter-db607a4151ad2d62.d: /Users/bencaunt/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wasmprinter-0.221.3/src/lib.rs /Users/bencaunt/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wasmprinter-0.221.3/src/component.rs /Users/bencaunt/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wasmprinter-0.221.3/src/operator.rs /Users/bencaunt/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wasmprinter-0.221.3/src/print.rs
+
+/Users/bencaunt/.openclaw/workspace/wasm-security-scanner/target/release/deps/libwasmprinter-db607a4151ad2d62.rlib: /Users/bencaunt/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wasmprinter-0.221.3/src/lib.rs /Users/bencaunt/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wasmprinter-0.221.3/src/component.rs /Users/bencaunt/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wasmprinter-0.221.3/src/operator.rs /Users/bencaunt/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wasmprinter-0.221.3/src/print.rs
+
+/Users/bencaunt/.openclaw/workspace/wasm-security-scanner/target/release/deps/libwasmprinter-db607a4151ad2d62.rmeta: /Users/bencaunt/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wasmprinter-0.221.3/src/lib.rs /Users/bencaunt/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wasmprinter-0.221.3/src/component.rs /Users/bencaunt/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wasmprinter-0.221.3/src/operator.rs /Users/bencaunt/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wasmprinter-0.221.3/src/print.rs
+
+/Users/bencaunt/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wasmprinter-0.221.3/src/lib.rs:
+/Users/bencaunt/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wasmprinter-0.221.3/src/component.rs:
+/Users/bencaunt/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wasmprinter-0.221.3/src/operator.rs:
+/Users/bencaunt/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wasmprinter-0.221.3/src/print.rs:

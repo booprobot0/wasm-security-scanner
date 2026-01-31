@@ -1,0 +1,14 @@
+/Users/bencaunt/.openclaw/workspace/wasm-sandbox-mvp/target/release/deps/serde-e3e8f8ea13bb2249.d: /Users/bencaunt/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs /Users/bencaunt/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs /Users/bencaunt/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs /Users/bencaunt/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs /Users/bencaunt/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs /Users/bencaunt/.openclaw/workspace/wasm-sandbox-mvp/target/release/build/serde-a434ca10dc136fc7/out/private.rs
+
+/Users/bencaunt/.openclaw/workspace/wasm-sandbox-mvp/target/release/deps/libserde-e3e8f8ea13bb2249.rlib: /Users/bencaunt/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs /Users/bencaunt/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs /Users/bencaunt/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs /Users/bencaunt/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs /Users/bencaunt/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs /Users/bencaunt/.openclaw/workspace/wasm-sandbox-mvp/target/release/build/serde-a434ca10dc136fc7/out/private.rs
+
+/Users/bencaunt/.openclaw/workspace/wasm-sandbox-mvp/target/release/deps/libserde-e3e8f8ea13bb2249.rmeta: /Users/bencaunt/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs /Users/bencaunt/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs /Users/bencaunt/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs /Users/bencaunt/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs /Users/bencaunt/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs /Users/bencaunt/.openclaw/workspace/wasm-sandbox-mvp/target/release/build/serde-a434ca10dc136fc7/out/private.rs
+
+/Users/bencaunt/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs:
+/Users/bencaunt/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs:
+/Users/bencaunt/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs:
+/Users/bencaunt/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs:
+/Users/bencaunt/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs:
+/Users/bencaunt/.openclaw/workspace/wasm-sandbox-mvp/target/release/build/serde-a434ca10dc136fc7/out/private.rs:
+
+# env-dep:OUT_DIR=/Users/bencaunt/.openclaw/workspace/wasm-sandbox-mvp/target/release/build/serde-a434ca10dc136fc7/out
